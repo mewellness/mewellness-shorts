@@ -243,5 +243,12 @@
   "hook": "How fast does an electric toothbrush move?",
   "fact": "A sonic toothbrush makes around 30,000 small strokes a minute, far faster than any hand",
   "price": ""
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "thermapparel-rallywrap",
+  "hook": "Why does an iced drink stay cold so long?",
+  "fact": "Melting ice soaks up heat but holds at 0°C until it has all melted (latent heat of a phase change)",
+  "price": "$785"
  }
 ]
