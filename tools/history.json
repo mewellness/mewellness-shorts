@@ -250,5 +250,12 @@
   "hook": "Why does an iced drink stay cold so long?",
   "fact": "Melting ice soaks up heat but holds at 0°C until it has all melted (latent heat of a phase change)",
   "price": "$785"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "oak-sleep-hub-2",
+  "hook": "Why does the cool side of the pillow stop working?",
+  "fact": "A cool pillow only feels cool until it warms up to your skin temperature",
+  "price": "$1,299"
  }
 ]
