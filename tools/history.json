@@ -257,5 +257,12 @@
   "hook": "Why does the cool side of the pillow stop working?",
   "fact": "A cool pillow only feels cool until it warms up to your skin temperature",
   "price": "$1,299"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "neuronic-light",
+  "hook": "A thermometer found light you can't see.",
+  "fact": "In 1800 William Herschel found a thermometer placed just past the red end of a prism's spectrum still warmed up: he had discovered infrared",
+  "price": ""
  }
 ]
