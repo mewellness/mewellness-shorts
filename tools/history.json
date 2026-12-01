@@ -264,5 +264,12 @@
   "hook": "A thermometer found light you can't see.",
   "fact": "In 1800 William Herschel found a thermometer placed just past the red end of a prism's spectrum still warmed up: he had discovered infrared",
   "price": ""
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "powerbreathe-k4",
+  "hook": "Why are snorkels so short?",
+  "fact": "Even a metre underwater, water pressure on your chest makes breathing in through a tube very hard work, so snorkels are kept short",
+  "price": "$1,127.50"
  }
 ]
