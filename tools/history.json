@@ -271,5 +271,12 @@
   "hook": "Why are snorkels so short?",
   "fact": "Even a metre underwater, water pressure on your chest makes breathing in through a tube very hard work, so snorkels are kept short",
   "price": "$1,127.50"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "oxyrevo-quest30",
+  "hook": "The air is pressing on you right now.",
+  "fact": "At sea level, air presses on every square centimetre of you with about 1 kg of force",
+  "price": ""
  }
 ]
