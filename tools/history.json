@@ -278,5 +278,12 @@
   "hook": "The air is pressing on you right now.",
   "fact": "At sea level, air presses on every square centimetre of you with about 1 kg of force",
   "price": ""
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "marodyne-liv",
+  "hook": "Why do rails hum before the train arrives?",
+  "fact": "Sound travels more than 10 times faster through steel than through air, so rails hum before a train arrives",
+  "price": ""
  }
 ]
