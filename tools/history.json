@@ -285,5 +285,12 @@
   "hook": "Why do rails hum before the train arrives?",
   "fact": "Sound travels more than 10 times faster through steel than through air, so rails hum before a train arrives",
   "price": ""
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "oska-pulse",
+  "hook": "How does a phone charge with no cable?",
+  "fact": "Wireless chargers use a changing magnetic field to induce current in a coil in the phone (electromagnetic induction), and it passes through a plastic case",
+  "price": "$1,395"
  }
 ]
