@@ -292,5 +292,12 @@
   "hook": "How does a phone charge with no cable?",
   "fact": "Wireless chargers use a changing magnetic field to induce current in a coil in the phone (electromagnetic induction), and it passes through a plastic case",
   "price": "$1,395"
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "oxyrevo-quest36",
+  "hook": "Why does a pressure cooker cook so fast?",
+  "fact": "Sealed at about 2 atmospheres, a pressure cooker lets water reach around 120°C before boiling, instead of 100°C",
+  "price": ""
  }
 ]
