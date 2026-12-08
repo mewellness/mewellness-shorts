@@ -306,5 +306,12 @@
   "hook": "Try this with your TV remote.",
   "fact": "Point a TV remote at a phone camera and press a button: many phone cameras show its infrared LED flashing, light our eyes can't see",
   "price": ""
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "oxyrevo-apex36",
+  "hook": "Why does a soft drink fizz when you open it?",
+  "fact": "A sealed soft drink holds extra CO2 dissolved under pressure; opening it drops the pressure and the gas escapes as bubbles (Henry's law)",
+  "price": ""
  }
 ]
