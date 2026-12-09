@@ -313,5 +313,6 @@
   "hook": "Why does a soft drink fizz when you open it?",
   "fact": "A sealed soft drink holds extra CO2 dissolved under pressure; opening it drops the pressure and the gas escapes as bubbles (Henry's law)",
   "price": ""
- }
+ },
+  {"date": "2026-12-11", "slug": "neuradiant-1070", "hook": "Why does your finger glow red over a torch?", "fact": "A torch behind a fingertip makes it glow red because skin and blood absorb blue and green light but let red through; near-infrared sits in the same optical window", "price": ""}
 ]
