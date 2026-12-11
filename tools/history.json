@@ -327,5 +327,12 @@
   "hook": "Why do fighter pilots wear inflatable pants?",
   "fact": "Fighter pilots' G-suits inflate air bladders around the legs in high-g turns so g-force can't pull blood down into the legs",
   "price": "$1,499"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "theragun-pro-plus",
+  "hook": "Why does a metal bench feel colder than wood?",
+  "fact": "In the same air, metal and wood are the same temperature; metal feels colder because it conducts heat away from your skin much faster",
+  "price": "$949"
  }
 ]
