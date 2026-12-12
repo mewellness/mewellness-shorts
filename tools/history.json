@@ -334,5 +334,12 @@
   "hook": "Why does a metal bench feel colder than wood?",
   "fact": "In the same air, metal and wood are the same temperature; metal feels colder because it conducts heat away from your skin much faster",
   "price": "$949"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "rapid-release-pro3",
+  "hook": "How does your phone buzz in your pocket?",
+  "fact": "A phone buzzes because a tiny motor inside shakes a small weight back and forth many times a second; small fast movements spread through the whole surface",
+  "price": ""
  }
 ]
