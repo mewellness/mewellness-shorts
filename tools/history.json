@@ -341,5 +341,12 @@
   "hook": "How does your phone buzz in your pocket?",
   "fact": "A phone buzzes because a tiny motor inside shakes a small weight back and forth many times a second; small fast movements spread through the whole surface",
   "price": ""
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "thermapparel-rallywrap",
+  "hook": "Why do elephants have such big ears?",
+  "fact": "Elephants' large, thin ears carry blood vessels close to the skin; flapping them moves air over that blood and helps shed body heat",
+  "price": "$785"
  }
 ]
