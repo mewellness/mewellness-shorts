@@ -348,5 +348,12 @@
   "hook": "Why do elephants have such big ears?",
   "fact": "Elephants' large, thin ears carry blood vessels close to the skin; flapping them moves air over that blood and helps shed body heat",
   "price": "$785"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "oak-sleep-hub-2",
+  "hook": "How does a car engine stay cool?",
+  "fact": "Most car engines are cooled by liquid: a pump moves coolant through the engine and out to the radiator, where moving air carries the heat away",
+  "price": "$1,299"
  }
 ]
