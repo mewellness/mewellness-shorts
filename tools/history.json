@@ -52,7 +52,7 @@
   "date": "2026-10-28",
   "slug": "thermapparel-rallywrap",
   "hook": "Why cool beats icy.",
-  "fact": "These PCM packs freeze at around 15°C, not 0°C like ice",
+  "fact": "These PCM packs freeze at around 15\u00b0C, not 0\u00b0C like ice",
   "price": "$785"
  },
  {
@@ -248,7 +248,7 @@
   "date": "2026-11-30",
   "slug": "thermapparel-rallywrap",
   "hook": "Why does an iced drink stay cold so long?",
-  "fact": "Melting ice soaks up heat but holds at 0°C until it has all melted (latent heat of a phase change)",
+  "fact": "Melting ice soaks up heat but holds at 0\u00b0C until it has all melted (latent heat of a phase change)",
   "price": "$785"
  },
  {
@@ -297,7 +297,7 @@
   "date": "2026-12-08",
   "slug": "oxyrevo-quest36",
   "hook": "Why does a pressure cooker cook so fast?",
-  "fact": "Sealed at about 2 atmospheres, a pressure cooker lets water reach around 120°C before boiling, instead of 100°C",
+  "fact": "Sealed at about 2 atmospheres, a pressure cooker lets water reach around 120\u00b0C before boiling, instead of 100\u00b0C",
   "price": ""
  },
  {
@@ -355,5 +355,12 @@
   "hook": "How does a car engine stay cool?",
   "fact": "Most car engines are cooled by liquid: a pump moves coolant through the engine and out to the radiator, where moving air carries the heat away",
   "price": "$1,299"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "neuronic-light",
+  "hook": "Why did old light bulbs get so hot?",
+  "fact": "An old incandescent bulb turns about 90% of its power into heat rather than visible light; LEDs emit a narrow band of wavelengths with far less wasted heat",
+  "price": ""
  }
 ]
