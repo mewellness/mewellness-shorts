@@ -369,5 +369,12 @@
   "hook": "Why is breathing harder up a mountain?",
   "fact": "At about 2,500 m air pressure is roughly 25% lower, so each breath holds about a quarter fewer oxygen molecules",
   "price": "$1,127.50"
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "oxyrevo-quest30",
+  "hook": "Why is a sealed can so hard to squeeze?",
+  "fact": "Gas inside a sealed soft drink can pushes outward on its thin walls, so an unopened can resists squeezing while an opened one crumples easily",
+  "price": ""
  }
 ]
