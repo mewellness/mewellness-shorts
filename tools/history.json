@@ -375,7 +375,8 @@
   "slug": "oxyrevo-quest30",
   "hook": "Why is a sealed can so hard to squeeze?",
   "fact": "Gas inside a sealed soft drink can pushes outward on its thin walls, so an unopened can resists squeezing while an opened one crumples easily",
-  "price": ""
+  "price": "",
+  "note": "YouTube upload failed 23 Dec (YouTube API daily upload quota); YouTube Short moved to 2026-12-26 17:00. IG Reel/FB Reel/TikTok of it already published 23 Dec: do not cross-post again."
  },
  {
   "date": "2026-12-24",
@@ -383,5 +384,12 @@
   "hook": "Why do astronauts exercise 2 hours a day?",
   "fact": "Without gravity loading the skeleton, astronauts can lose 1 to 1.5% of bone density a month in space, so ISS crews exercise about two hours a day",
   "price": ""
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "oska-pulse",
+  "hook": "How does a speaker make sound?",
+  "fact": "A speaker pulses electric current through a coil next to a magnet; each pulse creates a magnetic push that moves the cone and makes sound",
+  "price": "$1,395"
  }
 ]
