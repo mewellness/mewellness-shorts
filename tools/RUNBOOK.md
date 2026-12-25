@@ -5,9 +5,10 @@ Goal: one YouTube Short published every day at 17:00 Australia/Sydney on the MeW
 ## Content rules
 - High-value MeWellness products only. Never ice baths, never the AFO, never sister brands (Air Relax, RehaCare etc.).
 - Product pool (rotate, never the same product two days running, avoid repeating a product within 7 days):
-  Oak Sleep HUB 2, OxyRevo Apex36, OxyRevo Quest30, OxyRevo Quest36, Neuradiant 1070, Neuronic LIGHT,
+  Oak Sleep HUB 2, Neuradiant 1070, Neuronic LIGHT,
   Therabody JetBoots PRO Plus, OSKA Pulse, POWERbreathe K4, Theragun PRO Plus, ThermApparel RallyWrap,
   Rapid Release Pro3, Marodyne LiV, TheraFace Mask.
+- OxyRevo / hyperbaric chambers were removed from the website on 26 Dec 2026: never make or cross-post Shorts for them.
 - Story structure (products.json format): hook (top line), then four beats labelled
   "The fact" / "Why it matters" / "What changes" / "Meet", then the CTA.
 - Make it interesting: a genuine, checkable fact; why it matters in everyday life; how life changes with the product.
@@ -16,7 +17,7 @@ Goal: one YouTube Short published every day at 17:00 Australia/Sydney on the MeW
   prevents or diagnoses any disease or condition, no testimonials, no "clinically proven". Add
   "Always read the label and follow the directions for use." to captions for light therapy, PEMF, hyperbaric,
   vibration platform products. Use prices only if already published (see history.json / existing posts).
-- B2B products (Quest30, Quest36, Rapid Release Pro3): CTA mewellness.com.au/contact with a clinic-quote label.
+- B2B products (Rapid Release Pro3): CTA mewellness.com.au/contact with a clinic-quote label.
 - Silent video, no voiceover, no music.
 
 ## Images
