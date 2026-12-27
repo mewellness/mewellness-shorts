@@ -391,5 +391,12 @@
   "hook": "How does a speaker make sound?",
   "fact": "A speaker pulses electric current through a coil next to a magnet; each pulse creates a magnetic push that moves the cone and makes sound",
   "price": "$1,395"
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "theraface-mask",
+  "hook": "Why do leaves look green?",
+  "fact": "Leaves look green because chlorophyll absorbs mostly red and blue light and reflects green",
+  "price": ""
  }
 ]
