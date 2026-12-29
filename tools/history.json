@@ -405,5 +405,19 @@
     "hook": "How do security cameras see in the dark?",
     "fact": "Many security cameras see at night by lighting the scene with infrared LEDs invisible to the eye; LEDs can be built to emit one precise wavelength",
     "price": ""
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "therabody-jetboots-pro-plus",
+    "hook": "Why does a bike tyre get firmer as you pump?",
+    "fact": "Pump more air into a fixed space and the pressure rises, so it pushes back harder",
+    "price": "$1,499"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "theraface-mask",
+    "hook": "Why do leaves look green?",
+    "fact": "YouTube-only retry of the 2026-12-29 Short (failed: YouTube daily upload quota). Already published on IG Reel, FB Reel, TikTok and LinkedIn on 2026-12-29: do NOT cross-post again.",
+    "price": ""
   }
 ]
