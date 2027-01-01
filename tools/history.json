@@ -7,6 +7,13 @@
     "price": "$1,299"
   },
   {
+    "date": "2026-10-21",
+    "slug": "theraface-mask",
+    "hook": "Salon-style light therapy, at home.",
+    "fact": "LED masks use red light and near-infrared light, each a different wavelength",
+    "price": ""
+  },
+  {
     "date": "2026-10-22",
     "slug": "oxyrevo-apex36",
     "hook": "What does 1.5 ATA actually mean?",
@@ -26,20 +33,6 @@
     "hook": "Why 1070nm light?",
     "fact": "Near-infrared light at 1070nm travels deeper than the red light most devices use",
     "price": ""
-  },
-  {
-    "date": "2026-11-02",
-    "slug": "powerbreathe-k4",
-    "hook": "Ever trained your breathing muscles?",
-    "fact": "Your diaphragm is a muscle, and like any muscle it responds to resistance training",
-    "price": "$1,127.50"
-  },
-  {
-    "date": "2026-11-03",
-    "slug": "oska-pulse",
-    "hook": "You won't feel it. That's the point.",
-    "fact": "PEMF sends gentle electromagnetic pulses into the area a device sits on",
-    "price": "$1,395"
   },
   {
     "date": "2026-10-27",
@@ -84,11 +77,18 @@
     "price": ""
   },
   {
-    "date": "2026-10-21",
-    "slug": "theraface-mask",
-    "hook": "Salon-style light therapy, at home.",
-    "fact": "LED masks use red light and near-infrared light, each a different wavelength",
-    "price": ""
+    "date": "2026-11-02",
+    "slug": "powerbreathe-k4",
+    "hook": "Ever trained your breathing muscles?",
+    "fact": "Your diaphragm is a muscle, and like any muscle it responds to resistance training",
+    "price": "$1,127.50"
+  },
+  {
+    "date": "2026-11-03",
+    "slug": "oska-pulse",
+    "hook": "You won't feel it. That's the point.",
+    "fact": "PEMF sends gentle electromagnetic pulses into the area a device sits on",
+    "price": "$1,395"
   },
   {
     "date": "2026-11-05",
@@ -414,13 +414,6 @@
     "price": "$1,499"
   },
   {
-    "date": "2027-01-01",
-    "slug": "theraface-mask",
-    "hook": "Why do leaves look green?",
-    "fact": "YouTube-only retry of the 2026-12-29 Short (failed: YouTube daily upload quota). Already published on IG Reel, FB Reel, TikTok and LinkedIn on 2026-12-29: do NOT cross-post again.",
-    "price": ""
-  },
-  {
     "date": "2027-01-02",
     "slug": "neuradiant-1070",
     "hook": "How do security cameras see in the dark?",
@@ -433,5 +426,12 @@
     "hook": "Why does a bike tyre get firmer as you pump?",
     "fact": "YouTube-only retry of the 2026-12-31 Short (failed: YouTube daily upload quota). Already published on IG Reel, FB Reel, TikTok and LinkedIn on 2026-12-31: do NOT cross-post again.",
     "price": "$1,499"
+  },
+  {
+    "date": "2027-01-04",
+    "slug": "theraface-mask",
+    "hook": "Why do leaves look green?",
+    "fact": "YouTube-only retry of the 2026-12-29 Short (failed again on 2027-01-01: YouTube daily upload quota; moved to 2027-01-04). Already published on IG Reel, FB Reel, TikTok and LinkedIn on 2026-12-29: do NOT cross-post again.",
+    "price": ""
   }
 ]
